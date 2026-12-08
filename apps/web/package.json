@@ -1,0 +1,33 @@
+{
+  "name": "@zyt/web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zyt Studio multimedia production workspace",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "echo 'Playwright tests will be added in Phase 1'"
+  },
+  "dependencies": {
+    "@zyt/shared": "1.0.0",
+    "@zyt/ui": "1.0.0",
+    "lucide-react": "^1.89.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,25 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+
+  api:
+    image: node:22-alpine
+    working_dir: /workspace
+    volumes:
+      - ./apps/api:/workspace
+    command: sh -c "npx tsx src/index.ts"
+    ports:
+      - "3001:3001"
+
+  worker:
+    image: node:22-alpine
+    working_dir: /workspace
+    volumes:
+      - ./apps/worker:/workspace
+    command: sh -c "npx tsx src/index.ts"
